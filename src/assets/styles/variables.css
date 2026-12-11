@@ -1,0 +1,13 @@
+:root {
+  --green: #062218;
+  --green-light: #103b2b;
+  --orange: #f4510b;
+  --orange-dark: #d94000;
+  --cream: #fbf0e8;
+  --background: #ffffff;
+  --text: #171a18;
+  --muted: #777777;
+  --border: #eae8e5;
+  --radius: 12px;
+  --shadow: 0 4px 16px rgba(0,0,0,.07);
+}

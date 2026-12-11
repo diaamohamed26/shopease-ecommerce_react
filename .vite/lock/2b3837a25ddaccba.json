@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/diaamohamedabdelazize/Desktop/programing/frontend/hm-ecommerce-react",
+  "configFile": null,
+  "mode": "development",
+  "pid": 34624,
+  "startTime": "darwin:Fri Dec 11 07:52:52 2026",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}

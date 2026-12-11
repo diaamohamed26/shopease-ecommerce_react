@@ -1,32 +1,89 @@
-# React + TypeScript + Vite
+# ShopEase — E-commerce Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive e-commerce storefront built with **React, TypeScript, and Vite**.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 [Visit ShopEase](https://shopease-ecommercereact.vercel.app/)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive design for desktop and mobile.
+- Home page with product and category sections.
+- Product listing and filtering.
+- Product details pages.
+- Shopping cart management.
+- Wishlist management.
+- Login and registration pages.
+- Checkout page.
+- Reusable UI components.
+- Client-side routing with React Router.
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+- React 19
+- TypeScript
+- Vite
+- React Router
+- Tailwind CSS
+- Axios
+- Lucide React
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/diaamohamed26/shopease-ecommerce_react.git
+cd shopease-ecommerce_react
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run Oxlint |
+
+## Project Structure
+
+```text
+src/
+├── assets/
+├── components/
+├── context/
+├── data/
+├── hooks/
+├── pages/
+├── routes/
+├── services/
+├── utils/
+└── types.ts
+```
+
+## Deployment
+
+Deployed on Vercel:
+
+https://shopease-ecommercereact.vercel.app/
+
+## Author
+
+**Diaa Mohamed Abdelazize**
+
+- GitHub: https://github.com/diaamohamed26
+- LinkedIn: https://linkedin.com/in/diaa-mohamed-a50460125
